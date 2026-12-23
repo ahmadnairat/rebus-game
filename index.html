@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#131210" />
+    <title>Rebus</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%233b0764'/%3E%3Ctext x='50' y='68' text-anchor='middle' font-size='58' font-family='Georgia,serif' fill='%23fde68a'%3ER%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400..800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <section id="start-screen" class="screen">
+        <p class="eyebrow">Picture puzzles</p>
+        <h1 class="title">Rebus</h1>
+        <p class="lede">Look at the card, say what it means, and see how many you can get.</p>
+        <p id="last-score" class="last-score" hidden></p>
+        <p id="load-status" class="status" role="status">Loading puzzles…</p>
+
+        <form id="setup-form">
+          <fieldset>
+            <legend>Category</legend>
+            <div id="category-options" class="options"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Round size</legend>
+            <div class="options">
+              <label class="option">
+                <input type="radio" name="size" value="10" checked />
+                <span>10</span>
+              </label>
+              <label class="option">
+                <input type="radio" name="size" value="20" />
+                <span>20</span>
+              </label>
+              <label class="option">
+                <input type="radio" name="size" value="all" />
+                <span>All <span id="size-all-count" class="option-count"></span></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <label class="option option-wide">
+            <input type="checkbox" id="shuffle" name="shuffle" checked />
+            <span>Shuffle</span>
+          </label>
+
+          <p id="round-summary" class="round-summary">This round: 10 puzzles</p>
+          <button type="submit" id="play" class="primary xl" disabled>Play</button>
+        </form>
+        <button type="button" id="open-games" class="xl" disabled>My games</button>
+      </section>
+
+      <section id="games-screen" class="screen" hidden>
+        <button type="button" id="games-back" class="back-button">Back</button>
+        <p class="eyebrow">On this device</p>
+        <h1 class="title-sm">My games</h1>
+        <p class="lede">Each game keeps its own rounds and the exact cards you pick.</p>
+        <button type="button" id="new-game" class="primary xl">New game</button>
+        <p id="games-empty" class="status">No games yet. Design one and it stays in this browser.</p>
+        <ul id="game-list" class="game-list"></ul>
+      </section>
+
+      <section id="design-screen" class="screen" hidden>
+        <button type="button" id="design-back" class="back-button">All games</button>
+        <p id="design-step" class="eyebrow">Step 1 of 2</p>
+        <h1 id="design-heading" class="title-sm">New game</h1>
+        <p id="save-status" class="status" role="status">Saved on this device</p>
+        <p id="design-message" class="design-message" role="alert"></p>
+
+        <div id="design-structure">
+          <div class="field">
+            <label for="game-name">Game name</label>
+            <input id="game-name" type="text" maxlength="80" autocomplete="off" placeholder="Friday game" />
+          </div>
+          <div class="size-row">
+            <label for="round-count">Rounds</label>
+            <div class="stepper">
+              <button type="button" id="rounds-dec" class="stepper-button" aria-label="Fewer rounds">−</button>
+              <input id="round-count" type="number" min="1" max="20" inputmode="numeric" aria-describedby="plan-summary" />
+              <button type="button" id="rounds-inc" class="stepper-button" aria-label="More rounds">+</button>
+            </div>
+          </div>
+          <p id="plan-note" class="lede">Set the rounds, then how many cards each one uses. Rounds can be different lengths. Lowering a number drops the extra cards.</p>
+          <div id="round-sizes" class="round-sizes"></div>
+          <p id="plan-summary" class="round-summary">Choose how many rounds first.</p>
+          <button type="button" id="start-picking" class="primary xl" disabled>Pick cards</button>
+        </div>
+
+        <div id="design-picker" hidden>
+          <button type="button" id="back-to-structure" class="back-button">Edit rounds</button>
+          <div class="round-nav">
+            <button type="button" id="prev-round">Previous</button>
+            <p id="round-position">Round 1 of 1</p>
+            <button type="button" id="next-round">Next</button>
+          </div>
+          <p id="pick-progress" class="round-summary"></p>
+          <p class="lede">Cards play in the order you add them. Tap a chosen card to remove it.</p>
+          <div id="picked-slots" class="slots"></div>
+          <div id="pick-filters" class="options pick-filters"></div>
+          <div class="field">
+            <label for="card-filter">Card number</label>
+            <input id="card-filter" type="text" inputmode="numeric" autocomplete="off" placeholder="65" />
+          </div>
+          <div id="card-grid" class="card-grid"></div>
+        </div>
+      </section>
+
+      <section id="play-screen" class="screen" hidden>
+        <header class="play-head">
+          <p id="progress" class="pill">1 / 1</p>
+          <p id="play-brand" class="brand">Rebus</p>
+          <p id="score" class="pill">Score 0</p>
+        </header>
+
+        <h1 id="question" class="question"></h1>
+
+        <figure class="puzzle-card">
+          <img id="puzzle-image" width="1600" height="900" alt="" />
+        </figure>
+
+        <div id="hint-well" class="hint-well">
+          <p id="hint-placeholder" class="hint-placeholder">Hints you open will show up here.</p>
+          <p id="hint-1" class="hint" hidden></p>
+          <p id="hint-2" class="hint" hidden></p>
+        </div>
+
+        <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+
+        <form id="guess-form">
+          <div class="field">
+            <label for="guess">Your guess</label>
+            <div class="guess-row">
+              <input id="guess" name="guess" type="text" autocomplete="off" enterkeyhint="go" placeholder="Type your answer" aria-describedby="feedback" />
+              <button type="submit" id="guess-button" class="primary">Guess</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="actions">
+          <button type="button" id="hint-1-button" aria-expanded="false" aria-controls="hint-1">Hint 1</button>
+          <button type="button" id="hint-2-button" aria-expanded="false" aria-controls="hint-2">Hint 2</button>
+          <button type="button" id="reveal-button">Reveal answer</button>
+          <button type="button" id="skip-button">Skip</button>
+          <button type="button" id="next-button" class="next" disabled>Next</button>
+        </div>
+      </section>
+
+      <section id="end-screen" class="screen" hidden>
+        <p id="end-eyebrow" class="eyebrow">Round complete</p>
+        <h1 id="end-title" class="title">Round complete</h1>
+        <p id="end-kicker" class="lede"></p>
+        <p id="round-scores" class="lede" hidden></p>
+        <p id="end-score" class="score-hero">0<span> / 0</span></p>
+        <ul class="stats">
+          <li><strong id="stat-hints">0</strong> hints used</li>
+          <li><strong id="stat-revealed">0</strong> revealed</li>
+          <li><strong id="stat-skipped">0</strong> skipped</li>
+        </ul>
+        <div class="end-actions">
+          <button type="button" id="next-game-round" class="primary wide" hidden>Next round</button>
+          <button type="button" id="play-again" class="primary">Play again</button>
+          <button type="button" id="new-round">New round</button>
+        </div>
+        <h2 class="review-heading">Review</h2>
+        <ol id="review" class="review"></ol>
+      </section>
+    </div>
+    <noscript><p class="noscript">Rebus needs JavaScript to load the puzzles and run the game.</p></noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,2210 @@
+[
+  {
+    "id": 1,
+    "image": "card_01.png",
+    "question": "What does this say?",
+    "answer": "Multiple choice",
+    "hint1": "How many times is the word written?",
+    "hint2": "Think of a type of exam question where you pick from several options."
+  },
+  {
+    "id": 2,
+    "image": "card_02.png",
+    "question": "What does this say?",
+    "answer": "First lady",
+    "hint1": "Look at which LADY the red arrow points to.",
+    "hint2": "It's the title given to a president's wife."
+  },
+  {
+    "id": 3,
+    "image": "card_03.png",
+    "question": "What does this say?",
+    "answer": "Green with envy",
+    "hint1": "The colour matters, and say the letters out loud.",
+    "hint2": "A feeling of jealousy, described with a colour."
+  },
+  {
+    "id": 4,
+    "image": "card_04.png",
+    "question": "What does this say?",
+    "answer": "Sell high, buy low",
+    "hint1": "Notice where each word sits on the card: top vs bottom.",
+    "hint2": "Classic stock-market advice about when to trade."
+  },
+  {
+    "id": 5,
+    "image": "card_05.png",
+    "question": "What does this say?",
+    "answer": "Mind over matter",
+    "hint1": "Pay attention to which word is above the other.",
+    "hint2": "A saying about willpower beating physical limits."
+  },
+  {
+    "id": 6,
+    "image": "card_06.png",
+    "question": "What does this say?",
+    "answer": "Man overboard",
+    "hint1": "One word is on top of the other — say it as one word.",
+    "hint2": "Something shouted when someone falls off a ship."
+  },
+  {
+    "id": 7,
+    "image": "card_07.png",
+    "question": "What does this say?",
+    "answer": "I understand",
+    "hint1": "Look at what's beneath the word STAND.",
+    "hint2": "A way of saying 'I get it'."
+  },
+  {
+    "id": 8,
+    "image": "card_08.png",
+    "question": "What does this say?",
+    "answer": "Reading between the lines",
+    "hint1": "Look at what sits between the letters.",
+    "hint2": "Finding a hidden meaning in a message."
+  },
+  {
+    "id": 9,
+    "image": "card_09.png",
+    "question": "What does this say?",
+    "answer": "Tricycle",
+    "hint1": "Count the repetitions — think of a number prefix.",
+    "hint2": "A child's three-wheeled ride."
+  },
+  {
+    "id": 10,
+    "image": "card_10.png",
+    "question": "What does this say?",
+    "answer": "Downtown",
+    "hint1": "Which direction do you read the letters?",
+    "hint2": "The centre of a city, where the shops and offices are."
+  },
+  {
+    "id": 11,
+    "image": "card_11.png",
+    "question": "What does this say?",
+    "answer": "Backward glance",
+    "hint1": "Read the word in the opposite direction.",
+    "hint2": "A quick look over your shoulder."
+  },
+  {
+    "id": 12,
+    "image": "card_12.png",
+    "question": "What does this say?",
+    "answer": "Banana split",
+    "hint1": "The word has been split into two pieces.",
+    "hint2": "A dessert with ice cream and fruit."
+  },
+  {
+    "id": 13,
+    "image": "card_13.png",
+    "question": "What does this say?",
+    "answer": "Head over heels",
+    "hint1": "Notice which body part is above the other.",
+    "hint2": "Describes being deeply in love."
+  },
+  {
+    "id": 14,
+    "image": "card_14.png",
+    "question": "What does this say?",
+    "answer": "Life after death",
+    "hint1": "Which word comes first, and which comes later?",
+    "hint2": "What some believe happens once we're gone."
+  },
+  {
+    "id": 15,
+    "image": "card_15.png",
+    "question": "What does this say?",
+    "answer": "Split second",
+    "hint1": "The word has been divided in two.",
+    "hint2": "A very, very short moment."
+  },
+  {
+    "id": 16,
+    "image": "card_16.png",
+    "question": "What does this say?",
+    "answer": "Long underwear",
+    "hint1": "One word is under the other.",
+    "hint2": "Warm garments worn beneath your clothes in winter."
+  },
+  {
+    "id": 17,
+    "image": "card_17.png",
+    "question": "What does this say?",
+    "answer": "Six feet underground",
+    "hint1": "Count the FEET and look at where GROUND is.",
+    "hint2": "Where you end up after a burial."
+  },
+  {
+    "id": 18,
+    "image": "card_18.png",
+    "question": "What does this say?",
+    "answer": "Feeling under the weather",
+    "hint1": "Notice what's above FEELING.",
+    "hint2": "A phrase for being slightly ill."
+  },
+  {
+    "id": 19,
+    "image": "card_19.png",
+    "question": "What does this say?",
+    "answer": "Eggs over easy",
+    "hint1": "Where are the EGGS compared with EASY?",
+    "hint2": "A way to order fried eggs at breakfast."
+  },
+  {
+    "id": 20,
+    "image": "card_20.png",
+    "question": "What does this say?",
+    "answer": "Water under the bridge",
+    "hint1": "Look at what's flowing below the other word.",
+    "hint2": "Past troubles that are forgiven and forgotten."
+  },
+  {
+    "id": 21,
+    "image": "card_21.png",
+    "question": "What does this say?",
+    "answer": "Paradise (pair of dice)",
+    "hint1": "Count the dice — two of a kind has a special name.",
+    "hint2": "A perfect, heavenly place."
+  },
+  {
+    "id": 22,
+    "image": "card_22.png",
+    "question": "What does this say?",
+    "answer": "Scrambled eggs",
+    "hint1": "The letters of a word are mixed up.",
+    "hint2": "A popular breakfast dish."
+  },
+  {
+    "id": 23,
+    "image": "card_23.png",
+    "question": "What does this say?",
+    "answer": "Back door",
+    "hint1": "The word is written in reverse.",
+    "hint2": "An entrance at the rear of a house."
+  },
+  {
+    "id": 24,
+    "image": "card_24.png",
+    "question": "What does this say?",
+    "answer": "Three little pigs",
+    "hint1": "Count the words and notice their size.",
+    "hint2": "A fairy tale with a big bad wolf."
+  },
+  {
+    "id": 25,
+    "image": "card_25.png",
+    "question": "What does this say?",
+    "answer": "Big deal",
+    "hint1": "Notice how big the word is.",
+    "hint2": "A sarcastic way to say 'so what?'"
+  },
+  {
+    "id": 26,
+    "image": "card_26.png",
+    "question": "What does this say?",
+    "answer": "Broken heart",
+    "hint1": "The word is cracked in two.",
+    "hint2": "How you feel after a breakup."
+  },
+  {
+    "id": 27,
+    "image": "card_27.png",
+    "question": "What does this say?",
+    "answer": "High chair",
+    "hint1": "Notice where the word is placed on the card.",
+    "hint2": "A seat for a baby at the dinner table."
+  },
+  {
+    "id": 28,
+    "image": "card_28.png",
+    "question": "What does this say?",
+    "answer": "Square meal",
+    "hint1": "Look at the shape around the word.",
+    "hint2": "A full, satisfying, nutritious meal."
+  },
+  {
+    "id": 29,
+    "image": "card_29.png",
+    "question": "What does this say?",
+    "answer": "Crosswalk",
+    "hint1": "Something has been done to the word with a line.",
+    "hint2": "A place on the road where pedestrians cross."
+  },
+  {
+    "id": 30,
+    "image": "card_30.png",
+    "question": "What does this say?",
+    "answer": "Endless love",
+    "hint1": "Look at what's missing at the end of the word.",
+    "hint2": "A romance that goes on forever."
+  },
+  {
+    "id": 31,
+    "image": "card_31.png",
+    "question": "What does this say?",
+    "answer": "Ghost town",
+    "hint1": "Notice the colour — the word looks almost invisible.",
+    "hint2": "An abandoned, empty place in the Wild West."
+  },
+  {
+    "id": 32,
+    "image": "card_32.png",
+    "question": "What does this say?",
+    "answer": "Noel (No L)",
+    "hint1": "Check the alphabet carefully — one letter is absent.",
+    "hint2": "A Christmas word."
+  },
+  {
+    "id": 33,
+    "image": "card_33.png",
+    "question": "What does this say?",
+    "answer": "Three blind mice",
+    "hint1": "Which letter is missing, and how many times?",
+    "hint2": "A nursery rhyme about small animals who can't see."
+  },
+  {
+    "id": 34,
+    "image": "card_34.png",
+    "question": "What does this say?",
+    "answer": "Long time no see",
+    "hint1": "Notice the length of TIME and what C sounds like.",
+    "hint2": "A greeting for someone you haven't met in ages."
+  },
+  {
+    "id": 35,
+    "image": "card_35.png",
+    "question": "What does this say?",
+    "answer": "Turn the tables",
+    "hint1": "Read the word backwards.",
+    "hint2": "To reverse a situation in your favour."
+  },
+  {
+    "id": 36,
+    "image": "card_36.png",
+    "question": "What does this say?",
+    "answer": "Reverse psychology",
+    "hint1": "The word is reversed.",
+    "hint2": "A trick where you get someone to do the opposite of what you say."
+  },
+  {
+    "id": 37,
+    "image": "card_37.png",
+    "question": "What does this say?",
+    "answer": "Needle in a haystack",
+    "hint1": "Find the word hidden inside another word.",
+    "hint2": "Something almost impossible to find."
+  },
+  {
+    "id": 38,
+    "image": "card_38.png",
+    "question": "What does this say?",
+    "answer": "Odd one out",
+    "hint1": "Notice which word is outside the box.",
+    "hint2": "The item that doesn't belong in a group."
+  },
+  {
+    "id": 39,
+    "image": "card_39.png",
+    "question": "What does this say?",
+    "answer": "Big fish in a small pond",
+    "hint1": "Compare the size of FISH with the letters around it.",
+    "hint2": "Someone important in a small community."
+  },
+  {
+    "id": 40,
+    "image": "card_40.png",
+    "question": "What does this say?",
+    "answer": "Little white lie",
+    "hint1": "Notice the size and colour of the word.",
+    "hint2": "A harmless untruth told to be polite."
+  },
+  {
+    "id": 41,
+    "image": "card_41.png",
+    "question": "What does this say?",
+    "answer": "Fly in the ointment",
+    "hint1": "One word is placed inside another.",
+    "hint2": "A small flaw that spoils something good."
+  },
+  {
+    "id": 42,
+    "image": "card_42.png",
+    "question": "What does this say?",
+    "answer": "Bend over backwards",
+    "hint1": "Notice which word is on top and how the second word is written.",
+    "hint2": "Going to great lengths to help someone."
+  },
+  {
+    "id": 43,
+    "image": "card_43.png",
+    "question": "What does this say?",
+    "answer": "Light at the end of the tunnel",
+    "hint1": "Where is LIGHT compared with TUNNEL?",
+    "hint2": "Hope after a long, difficult period."
+  },
+  {
+    "id": 44,
+    "image": "card_44.png",
+    "question": "What does this say?",
+    "answer": "Search high and low",
+    "hint1": "Notice where both words are placed on the card.",
+    "hint2": "Looking everywhere for something."
+  },
+  {
+    "id": 45,
+    "image": "card_45.png",
+    "question": "What does this say?",
+    "answer": "Tip of the iceberg",
+    "hint1": "Notice the waterline and the letter sticking out above it.",
+    "hint2": "Only a small part of a bigger problem is visible."
+  },
+  {
+    "id": 46,
+    "image": "card_46.png",
+    "question": "What does this say?",
+    "answer": "Head in the clouds",
+    "hint1": "One word is placed inside another.",
+    "hint2": "Describes a daydreamer."
+  },
+  {
+    "id": 47,
+    "image": "card_47.png",
+    "question": "What does this say?",
+    "answer": "See eye to eye",
+    "hint1": "Say each letter and number out loud.",
+    "hint2": "To agree completely with someone."
+  },
+  {
+    "id": 48,
+    "image": "card_48.png",
+    "question": "What does this say?",
+    "answer": "Think outside the box",
+    "hint1": "Where is THINK compared with the box?",
+    "hint2": "Being creative and unconventional."
+  },
+  {
+    "id": 49,
+    "image": "card_49.png",
+    "question": "What does this say?",
+    "answer": "Pie in the sky",
+    "hint1": "One word is placed inside another.",
+    "hint2": "An unrealistic dream or plan."
+  },
+  {
+    "id": 50,
+    "image": "card_50.png",
+    "question": "What does this say?",
+    "answer": "Once upon a time",
+    "hint1": "Notice which word sits on top of the other.",
+    "hint2": "How fairy tales usually begin."
+  },
+  {
+    "id": 51,
+    "image": "card_51.png",
+    "question": "What does this say?",
+    "answer": "Getting back on track",
+    "hint1": "Read the top word in reverse, then look at the word below.",
+    "hint2": "Returning to the right path after a setback."
+  },
+  {
+    "id": 52,
+    "image": "card_52.png",
+    "question": "What does this say?",
+    "answer": "Good afternoon",
+    "hint1": "Which word comes after the other?",
+    "hint2": "A greeting used later in the day."
+  },
+  {
+    "id": 53,
+    "image": "card_53.png",
+    "question": "What does this say?",
+    "answer": "Too close for comfort",
+    "hint1": "Count each word and say the numbers out loud.",
+    "hint2": "Feeling uneasy because something is near."
+  },
+  {
+    "id": 54,
+    "image": "card_54.png",
+    "question": "What does this say?",
+    "answer": "Think twice",
+    "hint1": "Count how many times the word appears.",
+    "hint2": "Advice to reconsider before deciding."
+  },
+  {
+    "id": 55,
+    "image": "card_55.png",
+    "question": "What does this say?",
+    "answer": "Cut out the middle man",
+    "hint1": "Notice the scissors and which word is boxed.",
+    "hint2": "Skipping the intermediary and dealing directly."
+  },
+  {
+    "id": 56,
+    "image": "card_56.png",
+    "question": "What does this say?",
+    "answer": "Checkpoint",
+    "hint1": "Name the mark inside the box, then name what the hand is doing.",
+    "hint2": "A place where travellers or racers have to stop and be checked."
+  },
+  {
+    "id": 57,
+    "image": "card_57.png",
+    "question": "What does this say?",
+    "answer": "Upset stomach",
+    "hint1": "Look at the letters on the top line. Which word do they spell, and where is it?",
+    "hint2": "How you feel when something you ate disagrees with you."
+  },
+  {
+    "id": 58,
+    "image": "card_58.png",
+    "question": "What does this say?",
+    "answer": "Foreigner",
+    "hint1": "Say the letter, the number and the letter out loud, one after another.",
+    "hint2": "Someone from another country."
+  },
+  {
+    "id": 59,
+    "image": "card_59.png",
+    "question": "What does this say?",
+    "answer": "Hurry up",
+    "hint1": "Read the letters in the other direction.",
+    "hint2": "What you tell someone who is too slow."
+  },
+  {
+    "id": 60,
+    "image": "card_60.png",
+    "question": "What does this say?",
+    "answer": "Life insurance",
+    "hint1": "Find the word in the middle, then say the two words around it as one word.",
+    "hint2": "A policy that pays your family if something happens to you."
+  },
+  {
+    "id": 61,
+    "image": "card_61.png",
+    "question": "What does this say?",
+    "answer": "White Christmas",
+    "hint1": "Look at the colour of the letters.",
+    "hint2": "Snowy holiday season, and a famous Bing Crosby song."
+  },
+  {
+    "id": 62,
+    "image": "card_62.png",
+    "question": "What does this say?",
+    "answer": "Serial killers",
+    "hint1": "What do Corn Flakes, Cocoa Puffs, Froot Loops and Rice Krispies have in common?",
+    "hint2": "Say the name of that food group out loud. It sounds like a word for criminals who strike again and again."
+  },
+  {
+    "id": 63,
+    "image": "card_63.png",
+    "question": "What does this say?",
+    "answer": "Ring of fire",
+    "hint1": "Notice which word is inside the piece of jewellery.",
+    "hint2": "A famous Johnny Cash song, and a volcano zone around the Pacific."
+  },
+  {
+    "id": 64,
+    "image": "card_64.png",
+    "question": "What does this say?",
+    "answer": "Mayonnaise",
+    "hint1": "Which word sits on top of the A's?",
+    "hint2": "A creamy white sandwich spread."
+  },
+  {
+    "id": 65,
+    "image": "card_65.png",
+    "question": "What does this say?",
+    "answer": "Light at the end of the tunnel",
+    "hint1": "Which letter is up in the air, and which end of the word does it belong to?",
+    "hint2": "Hope after a long, difficult period."
+  },
+  {
+    "id": 66,
+    "image": "card_66.png",
+    "question": "What does this say?",
+    "answer": "Midlife crisis",
+    "hint1": "Find the word in the middle of the other word.",
+    "hint2": "A panic some people feel in their forties."
+  },
+  {
+    "id": 67,
+    "image": "card_67.png",
+    "question": "What does this say?",
+    "answer": "Bright idea",
+    "hint1": "What direction is the red arrow pointing? Add one letter to it.",
+    "hint2": "A clever thought that suddenly pops into your head."
+  },
+  {
+    "id": 68,
+    "image": "card_68.png",
+    "question": "What does this say?",
+    "answer": "Throw in the towel",
+    "hint1": "What would a boxer's coach do with THE TOWEL to stop the fight?",
+    "hint2": "To give up and admit defeat."
+  },
+  {
+    "id": 69,
+    "image": "card_69.png",
+    "question": "What does this say?",
+    "answer": "Breaking Bad",
+    "hint1": "What is happening to the word?",
+    "hint2": "A TV series about a chemistry teacher turned drug maker."
+  },
+  {
+    "id": 70,
+    "image": "card_70.png",
+    "question": "What does this say?",
+    "answer": "Getting into it",
+    "hint1": "Find the word hidden inside the repeated word.",
+    "hint2": "Starting to really enjoy something."
+  },
+  {
+    "id": 71,
+    "image": "card_71.png",
+    "question": "What does this say?",
+    "answer": "Two and a Half Men",
+    "hint1": "Count the symbols, and notice the last one is cut in half.",
+    "hint2": "A sitcom starring Charlie Sheen."
+  },
+  {
+    "id": 72,
+    "image": "card_72.png",
+    "question": "What does this say?",
+    "answer": "Nice guys finish last",
+    "hint1": "Which place did the nice guys come in?",
+    "hint2": "A saying that kindness doesn't always win."
+  },
+  {
+    "id": 73,
+    "image": "card_73.png",
+    "question": "What does this say?",
+    "answer": "Down to earth",
+    "hint1": "Which direction do the letters run?",
+    "hint2": "Describes someone humble and practical."
+  },
+  {
+    "id": 74,
+    "image": "card_74.png",
+    "question": "What does this say?",
+    "answer": "Attorney general",
+    "hint1": "One letter has been turned. Describe that letter in three words and say them fast.",
+    "hint2": "A country's top lawyer."
+  },
+  {
+    "id": 75,
+    "image": "card_75.png",
+    "question": "What does this say?",
+    "answer": "Taxable income",
+    "hint1": "Find the word in the middle of the other word.",
+    "hint2": "Earnings that the government gets a share of."
+  },
+  {
+    "id": 76,
+    "image": "card_76.png",
+    "question": "What does this say?",
+    "answer": "Missing the point",
+    "hint1": "Pi is normally 3.14159. What's gone?",
+    "hint2": "Not understanding what really matters."
+  },
+  {
+    "id": 77,
+    "image": "card_77.png",
+    "question": "What does this say?",
+    "answer": "Ohio",
+    "hint1": "Where are the two O's? Say it as 'O ... O'.",
+    "hint2": "A US state."
+  },
+  {
+    "id": 78,
+    "image": "card_78.png",
+    "question": "What does this say?",
+    "answer": "No pun intended",
+    "hint1": "The red sign means 'no'. Count the DIDs around it.",
+    "hint2": "Said after an accidental joke."
+  },
+  {
+    "id": 79,
+    "image": "card_79.png",
+    "question": "What does this say?",
+    "answer": "Coffee break",
+    "hint1": "What drink is spelled out, and what has happened to it?",
+    "hint2": "A short rest at work."
+  },
+  {
+    "id": 80,
+    "image": "card_80.png",
+    "question": "What does this say?",
+    "answer": "Split personality",
+    "hint1": "Look at what divides the word.",
+    "hint2": "Having two very different sides to your character."
+  },
+  {
+    "id": 81,
+    "image": "card_81.png",
+    "question": "What does this say?",
+    "answer": "24/7",
+    "hint1": "Count how many times 24 is written.",
+    "hint2": "All day, every day."
+  },
+  {
+    "id": 82,
+    "image": "card_82.png",
+    "question": "What does this say?",
+    "answer": "Mixed emotions",
+    "hint1": "The letters of one word are jumbled all over the card.",
+    "hint2": "Feeling happy and sad at the same time."
+  },
+  {
+    "id": 83,
+    "image": "card_83.png",
+    "question": "What does this say?",
+    "answer": "Copycat",
+    "hint1": "Which animal is hidden inside the word, and what does the word mean?",
+    "hint2": "Someone who imitates others."
+  },
+  {
+    "id": 84,
+    "image": "card_84.png",
+    "question": "What country is this?",
+    "answer": "China",
+    "hint1": "Say what the first emoji is, then the letter.",
+    "hint2": "The world's most populous country in East Asia (after India)."
+  },
+  {
+    "id": 85,
+    "image": "card_85.png",
+    "question": "What country is this?",
+    "answer": "Iran",
+    "hint1": "The blue sign is a letter. Say what the person is doing, but in the past tense.",
+    "hint2": "A country in the Middle East, capital Tehran."
+  },
+  {
+    "id": 86,
+    "image": "card_86.png",
+    "question": "What country is this?",
+    "answer": "Cuba",
+    "hint1": "What's another word for an ice block? Add the letter.",
+    "hint2": "A Caribbean island famous for cigars."
+  },
+  {
+    "id": 87,
+    "image": "card_87.png",
+    "question": "What country is this?",
+    "answer": "Panama",
+    "hint1": "Name the kitchen item, add the letter, then what the woman is about to become.",
+    "hint2": "A Central American country with a famous canal."
+  },
+  {
+    "id": 88,
+    "image": "card_88.png",
+    "question": "What country is this?",
+    "answer": "New Zealand",
+    "hint1": "Read the first sign, then the sound of sleeping, then the type of ground.",
+    "hint2": "A country of two main islands near Australia."
+  },
+  {
+    "id": 89,
+    "image": "card_89.png",
+    "question": "What country is this?",
+    "answer": "Morocco",
+    "hint1": "What sound does the cow make? Then the rock, then the letter.",
+    "hint2": "A North African country, home of Marrakesh."
+  },
+  {
+    "id": 90,
+    "image": "card_90.png",
+    "question": "What country is this?",
+    "answer": "Indonesia",
+    "hint1": "The envelope is going in. What's a female deer called, and which joint is shown?",
+    "hint2": "A huge island nation in Southeast Asia."
+  },
+  {
+    "id": 91,
+    "image": "card_91.png",
+    "question": "What country is this?",
+    "answer": "Peru",
+    "hint1": "Name the fruit, then a short name for the jumping animal.",
+    "hint2": "A South American country, home of Machu Picchu."
+  },
+  {
+    "id": 92,
+    "image": "card_92.png",
+    "question": "What country is this?",
+    "answer": "Denmark",
+    "hint1": "What are the trousers made of? Then what is the green tick?",
+    "hint2": "A Scandinavian country, home of LEGO."
+  },
+  {
+    "id": 93,
+    "image": "card_93.png",
+    "question": "What country is this?",
+    "answer": "Poland",
+    "hint1": "What's the striped thing outside a barber shop? Add the second picture.",
+    "hint2": "A country in Central Europe, capital Warsaw."
+  },
+  {
+    "id": 94,
+    "image": "card_94.png",
+    "question": "What country is this?",
+    "answer": "Sweden",
+    "hint1": "Treats are 'sweet'. Then name the trouser fabric.",
+    "hint2": "A Scandinavian country, home of IKEA."
+  },
+  {
+    "id": 95,
+    "image": "card_95.png",
+    "question": "What country is this?",
+    "answer": "Belgium",
+    "hint1": "Ring the bell, then think of the place where you lift weights.",
+    "hint2": "A European country famous for waffles and chocolate."
+  },
+  {
+    "id": 96,
+    "image": "card_96.png",
+    "question": "What country is this?",
+    "answer": "Iceland",
+    "hint1": "What's frozen, and what's the landscape?",
+    "hint2": "A Nordic island of volcanoes and geysers."
+  },
+  {
+    "id": 97,
+    "image": "card_97.png",
+    "question": "What country is this?",
+    "answer": "Oman",
+    "hint1": "The letter, then a gentleman.",
+    "hint2": "A country on the Arabian Peninsula, capital Muscat."
+  },
+  {
+    "id": 98,
+    "image": "card_98.png",
+    "question": "What country is this?",
+    "answer": "Singapore",
+    "hint1": "What does the microphone let you do? Add the letter, then what's happening to the wine.",
+    "hint2": "A city-state at the tip of the Malay Peninsula."
+  },
+  {
+    "id": 99,
+    "image": "card_99.png",
+    "question": "What store is this?",
+    "answer": "IKEA",
+    "hint1": "Say the body part, the object and the letter.",
+    "hint2": "A Swedish furniture store with flat-pack boxes."
+  },
+  {
+    "id": 100,
+    "image": "card_100.png",
+    "question": "What store is this?",
+    "answer": "Family Dollar",
+    "hint1": "Who are the people, and what's the money?",
+    "hint2": "A discount store chain with low prices."
+  },
+  {
+    "id": 101,
+    "image": "card_101.png",
+    "question": "What store is this?",
+    "answer": "Target",
+    "hint1": "What do you call the thing you aim at?",
+    "hint2": "A big-box store with a red bullseye logo."
+  },
+  {
+    "id": 102,
+    "image": "card_102.png",
+    "question": "What store is this?",
+    "answer": "Walgreens",
+    "hint1": "What is a brick part of? Then the colour of the heart.",
+    "hint2": "A US pharmacy chain."
+  },
+  {
+    "id": 103,
+    "image": "card_103.png",
+    "question": "What store is this?",
+    "answer": "Dollar General",
+    "hint1": "Money, then the highest rank in the army.",
+    "hint2": "A discount store chain found in small towns."
+  },
+  {
+    "id": 104,
+    "image": "card_104.png",
+    "question": "What store is this?",
+    "answer": "CVS",
+    "hint1": "Say the first one as a letter, then 'versus' as one letter.",
+    "hint2": "A US pharmacy chain."
+  },
+  {
+    "id": 105,
+    "image": "card_105.png",
+    "question": "What store is this?",
+    "answer": "Walmart",
+    "hint1": "Brick wall, the letter, then what the palette is for.",
+    "hint2": "The world's biggest retailer."
+  },
+  {
+    "id": 106,
+    "image": "card_106.png",
+    "question": "What store is this?",
+    "answer": "Aldi",
+    "hint1": "Take the full name of the reptile, remove GATOR, then add the dice.",
+    "hint2": "A German discount supermarket."
+  },
+  {
+    "id": 107,
+    "image": "card_107.png",
+    "question": "What store is this?",
+    "answer": "Trader Joe's",
+    "hint1": "The TM symbol is short for a 'trade...' word. A cup of coffee is a cup of ...?",
+    "hint2": "A grocery chain with Hawaiian-shirt staff."
+  },
+  {
+    "id": 108,
+    "image": "card_108.png",
+    "question": "What store is this?",
+    "answer": "Lowe's",
+    "hint1": "Everything is going down. What's the opposite of high?",
+    "hint2": "A home-improvement store."
+  },
+  {
+    "id": 109,
+    "image": "card_109.png",
+    "question": "What store is this?",
+    "answer": "Costco",
+    "hint1": "What does it do to your wallet? Then think of a rock word.",
+    "hint2": "A warehouse club where you buy in bulk."
+  },
+  {
+    "id": 110,
+    "image": "card_110.png",
+    "question": "What store is this?",
+    "answer": "Kroger",
+    "hint1": "Name the black bird, then the hair colour of the woman.",
+    "hint2": "A big US supermarket chain."
+  },
+  {
+    "id": 111,
+    "image": "card_111.png",
+    "question": "What store is this?",
+    "answer": "Meijer",
+    "hint1": "Who is the finger pointing at? Then what is the woman getting cut?",
+    "hint2": "A Midwest US supercentre chain."
+  },
+  {
+    "id": 112,
+    "image": "card_112.png",
+    "question": "What store is this?",
+    "answer": "Best Buy",
+    "hint1": "The pair are best friends. The waving hand says goodbye.",
+    "hint2": "An electronics store with a yellow tag logo."
+  },
+  {
+    "id": 113,
+    "image": "card_113.png",
+    "question": "What store is this?",
+    "answer": "Publix",
+    "hint1": "Where do you drink beers? Then the tongue is doing what?",
+    "hint2": "A Florida supermarket chain."
+  },
+  {
+    "id": 114,
+    "image": "card_114.png",
+    "question": "What car brand is this?",
+    "answer": "Nissan",
+    "hint1": "Name the body part, then say 'us' differently.",
+    "hint2": "A Japanese brand that makes the Leaf and the GT-R."
+  },
+  {
+    "id": 115,
+    "image": "card_115.png",
+    "question": "What car brand is this?",
+    "answer": "Honda",
+    "hint1": "Hand + letter. Say it fast.",
+    "hint2": "A Japanese brand that makes the Civic."
+  },
+  {
+    "id": 116,
+    "image": "card_116.png",
+    "question": "What car brand is this?",
+    "answer": "Porsche",
+    "hint1": "What's the wine doing? Then what sound does the shushing face make?",
+    "hint2": "A German sports-car brand that makes the 911."
+  },
+  {
+    "id": 117,
+    "image": "card_117.png",
+    "question": "What car brand is this?",
+    "answer": "Land Rover",
+    "hint1": "Name the ground, then think of someone who wanders.",
+    "hint2": "A British brand of off-road SUVs."
+  },
+  {
+    "id": 118,
+    "image": "card_118.png",
+    "question": "What car brand is this?",
+    "answer": "Ferrari",
+    "hint1": "What does a fox have on its body, what sound does a lion make, and which letter is being spoken?",
+    "hint2": "An Italian sports-car brand with a prancing horse."
+  },
+  {
+    "id": 119,
+    "image": "card_119.png",
+    "question": "What car brand is this?",
+    "answer": "BMW",
+    "hint1": "Take the first letter of each emoji's name.",
+    "hint2": "A German brand whose name is three letters."
+  },
+  {
+    "id": 120,
+    "image": "card_120.png",
+    "question": "What car brand is this?",
+    "answer": "Rolls-Royce",
+    "hint1": "What type of bread is the first? Then what grain is the second?",
+    "hint2": "A British luxury brand."
+  },
+  {
+    "id": 121,
+    "image": "card_121.png",
+    "question": "What car brand is this?",
+    "answer": "Lamborghini",
+    "hint1": "A baby sheep, cold, and a magical wish-granter.",
+    "hint2": "An Italian supercar brand with a bull logo."
+  },
+  {
+    "id": 122,
+    "image": "card_122.png",
+    "question": "What car brand is this?",
+    "answer": "Ford",
+    "hint1": "Say the number out loud, then the letter.",
+    "hint2": "An American brand that makes the Mustang."
+  },
+  {
+    "id": 123,
+    "image": "card_123.png",
+    "question": "What car brand is this?",
+    "answer": "Jeep",
+    "hint1": "What are the trousers made of? Then the sound of sleep.",
+    "hint2": "An American brand of rugged off-roaders."
+  },
+  {
+    "id": 124,
+    "image": "card_124.png",
+    "question": "What car brand is this?",
+    "answer": "Audi",
+    "hint1": "What sound would the pleading face make? Add the letter.",
+    "hint2": "A German brand with four rings."
+  },
+  {
+    "id": 125,
+    "image": "card_125.png",
+    "question": "What car brand is this?",
+    "answer": "Dodge",
+    "hint1": "Say the first animal, then add only the ending sound of the second animal's name.",
+    "hint2": "An American brand that makes the Charger."
+  },
+  {
+    "id": 126,
+    "image": "card_126.png",
+    "question": "What car brand is this?",
+    "answer": "Kia",
+    "hint1": "The thing that opens a lock, plus a letter.",
+    "hint2": "A South Korean brand that makes the Sportage."
+  },
+  {
+    "id": 127,
+    "image": "card_127.png",
+    "question": "What car brand is this?",
+    "answer": "Chrysler",
+    "hint1": "Start with what the first face is doing, then blend in the other two moods.",
+    "hint2": "An American brand owned by Stellantis."
+  },
+  {
+    "id": 128,
+    "image": "card_128.png",
+    "question": "What food is this?",
+    "answer": "Sandwich",
+    "hint1": "What is the beach made of? Then who rides a broom?",
+    "hint2": "A lunch made with two slices of bread."
+  },
+  {
+    "id": 129,
+    "image": "card_129.png",
+    "question": "What food is this?",
+    "answer": "Quiche",
+    "hint1": "Name the first object, then the sound the face is making.",
+    "hint2": "A French egg tart."
+  },
+  {
+    "id": 130,
+    "image": "card_130.png",
+    "question": "What food is this?",
+    "answer": "Tomato",
+    "hint1": "Name the body part, the month on the calendar, then the body part again.",
+    "hint2": "A red fruit that's often called a vegetable."
+  },
+  {
+    "id": 131,
+    "image": "card_131.png",
+    "question": "What food is this?",
+    "answer": "Carrot",
+    "hint1": "Name the vehicle, then the rodent.",
+    "hint2": "An orange root vegetable rabbits love."
+  },
+  {
+    "id": 132,
+    "image": "card_132.png",
+    "question": "What food is this?",
+    "answer": "Cabbage",
+    "hint1": "What's another name for a taxi? Then what does a police officer wear?",
+    "hint2": "A leafy green vegetable used in coleslaw."
+  },
+  {
+    "id": 133,
+    "image": "card_133.png",
+    "question": "What food is this?",
+    "answer": "Bulgogi",
+    "hint1": "Name the animal, what green means, and the letter.",
+    "hint2": "A Korean marinated beef dish."
+  },
+  {
+    "id": 134,
+    "image": "card_134.png",
+    "question": "What food is this?",
+    "answer": "French toast",
+    "hint1": "Which country's flag? Then what are the glasses doing?",
+    "hint2": "A breakfast of bread dipped in egg and fried."
+  },
+  {
+    "id": 135,
+    "image": "card_135.png",
+    "question": "What food is this?",
+    "answer": "Bagel",
+    "hint1": "Name the curved stretch of coast, then the seaside bird.",
+    "hint2": "A round bread roll with a hole in the middle."
+  },
+  {
+    "id": 136,
+    "image": "card_136.png",
+    "question": "What food is this?",
+    "answer": "Celery",
+    "hint1": "What's the small room in a prison called? Add the letters.",
+    "hint2": "A crunchy green stalk vegetable."
+  },
+  {
+    "id": 155,
+    "image": "card_155.png",
+    "question": "What country is this?",
+    "answer": "Spain",
+    "hint1": "Read the letter, then what the hurt face is feeling.",
+    "hint2": "A country on the Iberian Peninsula, capital Madrid."
+  },
+  {
+    "id": 156,
+    "image": "card_156.png",
+    "question": "What country is this?",
+    "answer": "Japan",
+    "hint1": "Read the letter, then name the cooking item.",
+    "hint2": "An island country in East Asia, capital Tokyo."
+  },
+  {
+    "id": 157,
+    "image": "card_157.png",
+    "question": "What country is this?",
+    "answer": "Germany",
+    "hint1": "What is the tiny green bug called? Then what is in the money bag?",
+    "hint2": "A country in Central Europe, capital Berlin."
+  },
+  {
+    "id": 158,
+    "image": "card_158.png",
+    "question": "What country is this?",
+    "answer": "Turkey",
+    "hint1": "Say the number, then the letter, then name the object.",
+    "hint2": "A country that sits in both Europe and Asia, capital Ankara."
+  },
+  {
+    "id": 159,
+    "image": "card_159.png",
+    "question": "What country is this?",
+    "answer": "Thailand",
+    "hint1": "What do you wear around your neck with a suit? Then name the ground.",
+    "hint2": "A Southeast Asian country, capital Bangkok."
+  },
+  {
+    "id": 160,
+    "image": "card_160.png",
+    "question": "What country is this?",
+    "answer": "Norway",
+    "hint1": "What does the red sign mean? Then another word for a road.",
+    "hint2": "A Scandinavian country famous for its fjords."
+  },
+  {
+    "id": 161,
+    "image": "card_161.png",
+    "question": "What country is this?",
+    "answer": "Finland",
+    "hint1": "What is the shark's triangle in the water called? Then name the ground.",
+    "hint2": "A Nordic country known as the land of a thousand lakes."
+  },
+  {
+    "id": 162,
+    "image": "card_162.png",
+    "question": "What country is this?",
+    "answer": "Ireland",
+    "hint1": "What is another word for the angry face's feeling? Then name the ground.",
+    "hint2": "An island country west of Great Britain, capital Dublin."
+  },
+  {
+    "id": 163,
+    "image": "card_163.png",
+    "question": "What country is this?",
+    "answer": "Chile",
+    "hint1": "Name the spicy vegetable. The country sounds the same.",
+    "hint2": "A long, thin country along the west coast of South America."
+  },
+  {
+    "id": 164,
+    "image": "card_164.png",
+    "question": "What country is this?",
+    "answer": "Greece",
+    "hint1": "Read the label on the tub. The country sounds almost the same.",
+    "hint2": "A Mediterranean country, capital Athens, birthplace of the Olympics."
+  },
+  {
+    "id": 165,
+    "image": "card_165.png",
+    "question": "What country is this?",
+    "answer": "Taiwan",
+    "hint1": "What do you wear around your neck with a suit? Then say the number.",
+    "hint2": "An island in East Asia, capital Taipei."
+  },
+  {
+    "id": 166,
+    "image": "card_166.png",
+    "question": "What country is this?",
+    "answer": "Portugal",
+    "hint1": "What kind of wine is in the glass? Then who is the finger pointing at, and what do you call a young woman?",
+    "hint2": "A country on the western edge of the Iberian Peninsula, capital Lisbon."
+  },
+  {
+    "id": 167,
+    "image": "card_167.png",
+    "question": "What country is this?",
+    "answer": "Hungary",
+    "hint1": "What does a drooling face feel like before dinner?",
+    "hint2": "A Central European country, capital Budapest."
+  },
+  {
+    "id": 168,
+    "image": "card_168.png",
+    "question": "What country is this?",
+    "answer": "France",
+    "hint1": "What are the potato sticks also called? Then name the insects.",
+    "hint2": "A Western European country, capital Paris."
+  },
+  {
+    "id": 169,
+    "image": "card_169.png",
+    "question": "What country is this?",
+    "answer": "Italy",
+    "hint1": "Name the body part, then the drink, then which part of the leg is shown.",
+    "hint2": "A boot-shaped country in Southern Europe, capital Rome."
+  },
+  {
+    "id": 170,
+    "image": "card_170.png",
+    "question": "What country is this?",
+    "answer": "Canada",
+    "hint1": "Name the tin, then read the letters.",
+    "hint2": "A North American country, capital Ottawa."
+  },
+  {
+    "id": 171,
+    "image": "card_171.png",
+    "question": "What country is this?",
+    "answer": "Brazil",
+    "hint1": "Name the swimwear, then the letter, then how the sick face feels.",
+    "hint2": "The largest country in South America, home of the Amazon rainforest."
+  },
+  {
+    "id": 172,
+    "image": "card_172.png",
+    "question": "What country is this?",
+    "answer": "Russia",
+    "hint1": "What is the running person doing? Then read the letter.",
+    "hint2": "The largest country in the world, capital Moscow."
+  },
+  {
+    "id": 173,
+    "image": "card_173.png",
+    "question": "What country is this?",
+    "answer": "India",
+    "hint1": "What is the tray doing with the letter? Then read the letter D and the last letter.",
+    "hint2": "A South Asian country, capital New Delhi."
+  },
+  {
+    "id": 174,
+    "image": "card_174.png",
+    "question": "What country is this?",
+    "answer": "Ukraine",
+    "hint1": "Read the letter, then name the tall machine on the building site.",
+    "hint2": "A country in Eastern Europe, capital Kyiv."
+  },
+  {
+    "id": 175,
+    "image": "card_175.png",
+    "question": "What car brand is this?",
+    "answer": "Toyota",
+    "hint1": "Name the stuffed bear, then read the letters.",
+    "hint2": "A Japanese brand that makes the Corolla."
+  },
+  {
+    "id": 176,
+    "image": "card_176.png",
+    "question": "What car brand is this?",
+    "answer": "Renault",
+    "hint1": "What is falling from the cloud? Then read the letter.",
+    "hint2": "A French brand that makes the Clio."
+  },
+  {
+    "id": 177,
+    "image": "card_177.png",
+    "question": "What car brand is this?",
+    "answer": "Citroën",
+    "hint1": "What is the French word for a lemon? Then what is the person doing?",
+    "hint2": "A French brand known for comfortable, quirky cars."
+  },
+  {
+    "id": 178,
+    "image": "card_178.png",
+    "question": "What car brand is this?",
+    "answer": "Alfa Romeo",
+    "hint1": "Name the Greek letter, then what the person in the boat is doing, then the sound a cat makes.",
+    "hint2": "An Italian brand that makes the Giulia."
+  },
+  {
+    "id": 179,
+    "image": "card_179.png",
+    "question": "What car brand is this?",
+    "answer": "Mercedes",
+    "hint1": "What is the sea creature called? Then what is the mouth doing, and read the ending.",
+    "hint2": "A German luxury brand, part of Mercedes-Benz."
+  },
+  {
+    "id": 180,
+    "image": "card_180.png",
+    "question": "What car brand is this?",
+    "answer": "Volkswagen",
+    "hint1": "What are people often called, informally? Then name the cart.",
+    "hint2": "A German brand that makes the Golf."
+  },
+  {
+    "id": 181,
+    "image": "card_181.png",
+    "question": "What car brand is this?",
+    "answer": "Mazda",
+    "hint1": "What is another word for corn? Then read the letters.",
+    "hint2": "A Japanese brand that makes the MX-5."
+  },
+  {
+    "id": 182,
+    "image": "card_182.png",
+    "question": "What car brand is this?",
+    "answer": "Bugatti",
+    "hint1": "Name the insects, then the letter, then the drink.",
+    "hint2": "A French maker of ultra-fast hypercars like the Chiron."
+  },
+  {
+    "id": 183,
+    "image": "card_183.png",
+    "question": "What car brand is this?",
+    "answer": "Acura",
+    "hint1": "Read the letter, then what the medicine does, then the letter again.",
+    "hint2": "The luxury brand of Honda."
+  },
+  {
+    "id": 184,
+    "image": "card_184.png",
+    "question": "What car brand is this?",
+    "answer": "Suzuki",
+    "hint1": "What are you doing with the needle and thread? Then where do the animals live, and name the last object.",
+    "hint2": "A Japanese brand that makes the Swift."
+  },
+  {
+    "id": 185,
+    "image": "card_185.png",
+    "question": "What car brand is this?",
+    "answer": "Subaru",
+    "hint1": "What are you doing with the needle and thread? Then what kind of chocolate is shown, and who is the finger pointing at?",
+    "hint2": "A Japanese brand known for all-wheel drive."
+  },
+  {
+    "id": 186,
+    "image": "card_186.png",
+    "question": "What car brand is this?",
+    "answer": "Bentley",
+    "hint1": "What happened to the nail? Then which part of the leg is shown?",
+    "hint2": "A British luxury brand that makes the Continental GT."
+  },
+  {
+    "id": 187,
+    "image": "card_187.png",
+    "question": "What car brand is this?",
+    "answer": "Tesla",
+    "hint1": "What is in the cup? Then name the big lizard.",
+    "hint2": "An American brand of electric cars, founded in 2003."
+  },
+  {
+    "id": 188,
+    "image": "card_188.png",
+    "question": "What car brand is this?",
+    "answer": "Isuzu",
+    "hint1": "What does the eye stand for? Then where do the animals live?",
+    "hint2": "A Japanese maker of pickups, SUVs and trucks."
+  },
+  {
+    "id": 189,
+    "image": "card_189.png",
+    "question": "What car brand is this?",
+    "answer": "Opel",
+    "hint1": "Read the letter, then name the object.",
+    "hint2": "A German brand that makes the Corsa."
+  },
+  {
+    "id": 190,
+    "image": "card_190.png",
+    "question": "What car brand is this?",
+    "answer": "Fiat",
+    "hint1": "Read the price tag, then say the symbol's name.",
+    "hint2": "An Italian brand that makes the 500."
+  },
+  {
+    "id": 191,
+    "image": "card_191.png",
+    "question": "What car brand is this?",
+    "answer": "Hummer",
+    "hint1": "Name the tool. The brand sounds the same.",
+    "hint2": "An American brand of big, rugged SUVs and trucks."
+  },
+  {
+    "id": 192,
+    "image": "card_192.png",
+    "question": "What car brand is this?",
+    "answer": "Jaguar",
+    "hint1": "Name the big spotted cat. The brand is named after it.",
+    "hint2": "A British luxury brand that makes the F-Pace."
+  },
+  {
+    "id": 193,
+    "image": "card_193.png",
+    "question": "What car brand is this?",
+    "answer": "Chery",
+    "hint1": "Name the fruit. The brand sounds the same.",
+    "hint2": "A Chinese car brand."
+  },
+  {
+    "id": 194,
+    "image": "card_194.png",
+    "question": "What car brand is this?",
+    "answer": "Lotus",
+    "hint1": "Name the flower. The brand is named after it.",
+    "hint2": "A British sports-car brand that makes the Elise."
+  },
+  {
+    "id": 195,
+    "image": "card_195.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "قطر",
+    "hint1": "ر + قطة",
+    "hint2": "ابدأ بحرف الراء ثم اسم الحيوان الأليف."
+  },
+  {
+    "id": 196,
+    "image": "card_196.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "مصر",
+    "hint1": "هرم + EG",
+    "hint2": "الحرفان EG هما اختصار اسم الدولة بالإنجليزية."
+  },
+  {
+    "id": 197,
+    "image": "card_197.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "زرافة",
+    "hint1": "افة + زر",
+    "hint2": "اقرأ «افة» ثم تخيّل زر الإغلاق."
+  },
+  {
+    "id": 198,
+    "image": "card_198.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "محامي",
+    "hint1": "مع + أم تحتضن طفلها",
+    "hint2": "الحرفان «مع» + كلمة «أمي»."
+  },
+  {
+    "id": 199,
+    "image": "card_199.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "بورسعيد",
+    "hint1": "بور + وجه يفكّر",
+    "hint2": "«بور» + «سعيد» التي تعني الفرح."
+  },
+  {
+    "id": 200,
+    "image": "card_200.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "عنب",
+    "hint1": "ب + عين",
+    "hint2": "حرف الباء ثم اسم عضو الإبصار."
+  },
+  {
+    "id": 201,
+    "image": "card_201.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "كباب",
+    "hint1": "ك + باب",
+    "hint2": "حرف الكاف ثم ما نطرقه للدخول."
+  },
+  {
+    "id": 202,
+    "image": "card_202.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "عبير",
+    "hint1": "ع + بئر",
+    "hint2": "حرف العين ثم البئر الذي نستخرج منه الماء."
+  },
+  {
+    "id": 203,
+    "image": "card_203.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "جمال",
+    "hint1": "ج + كيس المال",
+    "hint2": "حرف الجيم ثم «مال»."
+  },
+  {
+    "id": 204,
+    "image": "card_204.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "المغرب",
+    "hint1": "الم + طائرة ورقية",
+    "hint2": "«الم» + «غرب» (اتجاه غروب الشمس)."
+  },
+  {
+    "id": 205,
+    "image": "card_205.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "المجر",
+    "hint1": "جر + امرأة تشعر بالألم",
+    "hint2": "«جر» + «ألم»."
+  },
+  {
+    "id": 206,
+    "image": "card_206.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "صيدلي",
+    "hint1": "لي + صيد",
+    "hint2": "«لي» + ما يفعله الصياد."
+  },
+  {
+    "id": 207,
+    "image": "card_207.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "بابل",
+    "hint1": "ل + باب",
+    "hint2": "حرف اللام ثم باب البيت."
+  },
+  {
+    "id": 208,
+    "image": "card_208.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "بطيخ",
+    "hint1": "يخ + بطة",
+    "hint2": "«يخ» + الطائر الذي يسبح في الماء."
+  },
+  {
+    "id": 209,
+    "image": "card_209.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "الصومال",
+    "hint1": "الصو + عملات ذهبية",
+    "hint2": "«الصو» + «مال»."
+  },
+  {
+    "id": 210,
+    "image": "card_210.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "كلب",
+    "hint1": "ك + بذور/لب",
+    "hint2": "حرف الكاف ثم «لب»."
+  },
+  {
+    "id": 211,
+    "image": "card_211.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "طاجن",
+    "hint1": "طا + مصباح الجن",
+    "hint2": "«طا» + «جن»."
+  },
+  {
+    "id": 212,
+    "image": "card_212.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "نورة",
+    "hint1": "ة + لمبة مضيئة",
+    "hint2": "حرف التاء المربوطة ثم «نور»."
+  },
+  {
+    "id": 213,
+    "image": "card_213.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "حسن",
+    "hint1": "ح + عائلة",
+    "hint2": "حرف الحاء ثم ما تتكوّن منه الأسرة؟ «سن»."
+  },
+  {
+    "id": 214,
+    "image": "card_214.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "حارس",
+    "hint1": "س + شمس بنظارة",
+    "hint2": "حرف السين ثم «حار» (من حرارة الشمس)."
+  },
+  {
+    "id": 215,
+    "image": "card_215.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "قبرص",
+    "hint1": "س + قبر",
+    "hint2": "حرف السين ثم مكان الدفن."
+  },
+  {
+    "id": 216,
+    "image": "card_216.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "بئر السبع",
+    "hint1": "7 + بئر",
+    "hint2": "الرقم 7 + البئر."
+  },
+  {
+    "id": 217,
+    "image": "card_217.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "اوكرانيا",
+    "hint1": "انيا + مقلاع",
+    "hint2": "«انيا» + اقرأ اسم المقلاع."
+  },
+  {
+    "id": 218,
+    "image": "card_218.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "كرز",
+    "hint1": "ك + أرز",
+    "hint2": "حرف الكاف ثم حبوب الأرز."
+  },
+  {
+    "id": 219,
+    "image": "card_219.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "بيتزا",
+    "hint1": "زا + بيت",
+    "hint2": "«زا» + المنزل."
+  },
+  {
+    "id": 220,
+    "image": "card_220.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "آدم",
+    "hint1": "آ + قطرة دم",
+    "hint2": "حرف الألف ثم السائل الأحمر في الجسم."
+  },
+  {
+    "id": 221,
+    "image": "card_221.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "منار",
+    "hint1": "م + نار",
+    "hint2": "حرف الميم ثم النار."
+  },
+  {
+    "id": 222,
+    "image": "card_222.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "فلسطين",
+    "hint1": "فلس + يد على حجر",
+    "hint2": "«فلس» + «طين»."
+  },
+  {
+    "id": 223,
+    "image": "card_223.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "جيبوتي",
+    "hint1": "وتي + جيب البنطال",
+    "hint2": "«وتي» + «جيب»."
+  },
+  {
+    "id": 224,
+    "image": "card_224.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "بطريق",
+    "hint1": "ب + طريق",
+    "hint2": "حرف الباء ثم الطريق."
+  },
+  {
+    "id": 225,
+    "image": "card_225.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "مبرمج",
+    "hint1": "مبر + كوب",
+    "hint2": "«مبر» + «مج» (كوب)."
+  },
+  {
+    "id": 226,
+    "image": "card_226.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "بيت لحم",
+    "hint1": "بيت + لحم",
+    "hint2": "المنزل + قطعة اللحم."
+  },
+  {
+    "id": 227,
+    "image": "card_227.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "فرنسا",
+    "hint1": "سا + فرن الميكروويف",
+    "hint2": "«سا» + «فرن»."
+  },
+  {
+    "id": 228,
+    "image": "card_228.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "مالطا",
+    "hint1": "ظ + كيس مال",
+    "hint2": "الحرف الذي يشبه «ظ» هو «طا»، ثم «مال»."
+  },
+  {
+    "id": 229,
+    "image": "card_229.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "تين",
+    "hint1": "ن + ت",
+    "hint2": "حرف النون ثم حرف التاء."
+  },
+  {
+    "id": 230,
+    "image": "card_230.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "سمبوسه",
+    "hint1": "سم + وجه يرسل قبلة",
+    "hint2": "«سم» + «بوسة»."
+  },
+  {
+    "id": 231,
+    "image": "card_231.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "حسام",
+    "hint1": "ح + زجاجة سم",
+    "hint2": "حرف الحاء ثم «سم»."
+  },
+  {
+    "id": 232,
+    "image": "card_232.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "شيماء",
+    "hint1": "شي + قطرات ماء",
+    "hint2": "«شي» + «ماء»."
+  },
+  {
+    "id": 233,
+    "image": "card_233.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "سوريا",
+    "hint1": "يا + سور",
+    "hint2": "«يا» + السور المحيط."
+  },
+  {
+    "id": 234,
+    "image": "card_234.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "تونس",
+    "hint1": "نس + 2",
+    "hint2": "«نس» + نصف = «تو»."
+  },
+  {
+    "id": 235,
+    "image": "card_235.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "سنجاب",
+    "hint1": "جاب + سن",
+    "hint2": "«جاب» + السن في الفم."
+  },
+  {
+    "id": 236,
+    "image": "card_236.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "معلم",
+    "hint1": "م + علم مصر",
+    "hint2": "حرف الميم ثم «علم»."
+  },
+  {
+    "id": 237,
+    "image": "card_237.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "دبي",
+    "hint1": "ي + دب",
+    "hint2": "حرف الياء ثم الحيوان الضخم."
+  },
+  {
+    "id": 238,
+    "image": "card_238.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "السويد",
+    "hint1": "السو + يد",
+    "hint2": "«السو» + اليد."
+  },
+  {
+    "id": 239,
+    "image": "card_239.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "المانيا",
+    "hint1": "نيا + ألم في الظهر",
+    "hint2": "«نيا» + «ألم»."
+  },
+  {
+    "id": 240,
+    "image": "card_240.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "برقوق",
+    "hint1": "وق + برق",
+    "hint2": "«وق» + البرق."
+  },
+  {
+    "id": 241,
+    "image": "card_241.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "مكرونه",
+    "hint1": "م + فيروس كورونا",
+    "hint2": "حرف الميم ثم «كرونا»."
+  },
+  {
+    "id": 242,
+    "image": "card_242.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "وليد",
+    "hint1": "ول + يد",
+    "hint2": "«ول» + اليد."
+  },
+  {
+    "id": 243,
+    "image": "card_243.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "فاتن",
+    "hint1": "فا + 10",
+    "hint2": "«فا» + «تن» (عشرة بالإنجليزية)."
+  },
+  {
+    "id": 244,
+    "image": "card_244.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "اليابان",
+    "hint1": "اليا + علامة المنع",
+    "hint2": "«اليا» + «بان» (ممنوع)."
+  },
+  {
+    "id": 245,
+    "image": "card_245.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "كوبا",
+    "hint1": "ا + كوب",
+    "hint2": "حرف الألف ثم الكوب."
+  },
+  {
+    "id": 246,
+    "image": "card_246.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "سمكة",
+    "hint1": "كة + زجاجة سم",
+    "hint2": "«كة» + «سم»."
+  },
+  {
+    "id": 247,
+    "image": "card_247.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "بناء",
+    "hint1": "اء + حبوب البن",
+    "hint2": "«اء» + «بن»."
+  },
+  {
+    "id": 248,
+    "image": "card_248.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "مسقط",
+    "hint1": "مس + قطة",
+    "hint2": "«مس» + القطة."
+  },
+  {
+    "id": 249,
+    "image": "card_249.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "مانجو",
+    "hint1": "جو + رجل يفكّر",
+    "hint2": "«جو» + اسم الرجل المفكّر: «مان»."
+  },
+  {
+    "id": 250,
+    "image": "card_250.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "عصفور",
+    "hint1": "عص + 4",
+    "hint2": "«عص» + «فور» (أربعة بالإنجليزية)."
+  },
+  {
+    "id": 251,
+    "image": "card_251.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "بسبوسة",
+    "hint1": "بس + وجه يرسل قبلة",
+    "hint2": "«بس» + «بوسة»."
+  },
+  {
+    "id": 252,
+    "image": "card_252.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "تايوان",
+    "hint1": "تاي + 1",
+    "hint2": "«تاي» + «وان» (واحد بالإنجليزية)."
+  },
+  {
+    "id": 253,
+    "image": "card_253.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "نسرين",
+    "hint1": "ين + نسر",
+    "hint2": "«ين» + الطائر الجارح."
+  },
+  {
+    "id": 254,
+    "image": "card_254.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "أسيل",
+    "hint1": "أ + شلال/سيل",
+    "hint2": "حرف الألف ثم «سيل»."
+  },
+  {
+    "id": 255,
+    "image": "card_255.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "كمال",
+    "hint1": "ك + كيس مال",
+    "hint2": "حرف الكاف ثم «مال»."
+  },
+  {
+    "id": 256,
+    "image": "card_256.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "نيبال",
+    "hint1": "بال + أفخاذ دجاج",
+    "hint2": "«بال» + «ني»."
+  },
+  {
+    "id": 257,
+    "image": "card_257.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "سريلانكا",
+    "hint1": "يلانكا + وجه بسحّاب على الفم",
+    "hint2": "«يلانكا» + «سري»."
+  },
+  {
+    "id": 258,
+    "image": "card_258.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "منجد",
+    "hint1": "من + جدة",
+    "hint2": "«من» + «جد» مع حذف التاء المربوطة."
+  },
+  {
+    "id": 259,
+    "image": "card_259.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "كابول",
+    "hint1": "ول + قبعة",
+    "hint2": "«ول» + «كاب»."
+  },
+  {
+    "id": 260,
+    "image": "card_260.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "قشطة",
+    "hint1": "ق + فلفل حار مشتعل",
+    "hint2": "حرف القاف ثم «شطة»."
+  },
+  {
+    "id": 261,
+    "image": "card_261.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "غراب",
+    "hint1": "غر + أب يحمل ابنه",
+    "hint2": "«غر» + «أب»."
+  },
+  {
+    "id": 262,
+    "image": "card_262.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "بحرين",
+    "hint1": "ين + موج البحر",
+    "hint2": "«ين» + «بحر»."
+  },
+  {
+    "id": 263,
+    "image": "card_263.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "جربوع",
+    "hint1": "بوع + شخص يجرّ كيساً",
+    "hint2": "«بوع» + «جر»."
+  },
+  {
+    "id": 264,
+    "image": "card_264.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "شاورما",
+    "hint1": "ما + شخص يستحم",
+    "hint2": "«ما» + «شاور»."
+  },
+  {
+    "id": 265,
+    "image": "card_265.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "جزائر",
+    "hint1": "ج + سيّاح",
+    "hint2": "حرف الجيم ثم «زائر»."
+  },
+  {
+    "id": 266,
+    "image": "card_266.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "فارس",
+    "hint1": "س + فأر",
+    "hint2": "حرف السين ثم الفأر."
+  },
+  {
+    "id": 267,
+    "image": "card_267.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "ريتاج",
+    "hint1": "ري + تاج",
+    "hint2": "«ري» + التاج."
+  },
+  {
+    "id": 268,
+    "image": "card_268.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "سمكاري",
+    "hint1": "ري + سمك",
+    "hint2": "«ري» + «سمك»."
+  },
+  {
+    "id": 269,
+    "image": "card_269.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "مصر",
+    "hint1": "ر + مصاصة حلوى",
+    "hint2": "حرف الراء ثم «مص»."
+  },
+  {
+    "id": 270,
+    "image": "card_270.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "بجعة",
+    "hint1": "ب + كوب جعة",
+    "hint2": "حرف الباء ثم «جعة»."
+  },
+  {
+    "id": 271,
+    "image": "card_271.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "دمشق",
+    "hint1": "شق + قطرة دم",
+    "hint2": "«شق» + «دم»."
+  },
+  {
+    "id": 272,
+    "image": "card_272.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "يونان",
+    "hint1": "نان + رجل يشير إليك",
+    "hint2": "«نان» + «يو» (أنت بالإنجليزية)."
+  },
+  {
+    "id": 273,
+    "image": "card_273.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "برتقال",
+    "hint1": "برت + وجه يتكلم",
+    "hint2": "«برت» + «قال»."
+  },
+  {
+    "id": 274,
+    "image": "card_274.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "مختار",
+    "hint1": "تار + مخ",
+    "hint2": "«تار» + «مخ»."
+  },
+  {
+    "id": 275,
+    "image": "card_275.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "نورهان",
+    "hint1": "هان + لمبة",
+    "hint2": "«هان» + «نور»."
+  },
+  {
+    "id": 276,
+    "image": "card_276.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "عمان",
+    "hint1": "ع + رجل",
+    "hint2": "حرف العين ثم «مان» (رجل بالإنجليزية)."
+  },
+  {
+    "id": 277,
+    "image": "card_277.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "نورس",
+    "hint1": "س + لمبة",
+    "hint2": "حرف السين ثم «نور»."
+  },
+  {
+    "id": 278,
+    "image": "card_278.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "جاموس",
+    "hint1": "جا + شفرة حلاقة",
+    "hint2": "«جا» + «موس»."
+  },
+  {
+    "id": 279,
+    "image": "card_279.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "سكرتير",
+    "hint1": "تير + أرز",
+    "hint2": "«تير» + اقرأ إناء الأرز على أنه «سكر»."
+  },
+  {
+    "id": 280,
+    "image": "card_280.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "جدة",
+    "hint1": "ة + رجل كبير في السن",
+    "hint2": "حرف التاء المربوطة ثم «جد»."
+  },
+  {
+    "id": 281,
+    "image": "card_281.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "لبنان",
+    "hint1": "ان + كوب لبن",
+    "hint2": "«ان» + «لبن»."
+  },
+  {
+    "id": 282,
+    "image": "card_282.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "نمسا",
+    "hint1": "ا + حيوان النمس",
+    "hint2": "حرف الألف ثم حيوان النمس."
+  },
+  {
+    "id": 283,
+    "image": "card_283.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "فطائر",
+    "hint1": "ف + طائر",
+    "hint2": "حرف الفاء ثم الطائر."
+  },
+  {
+    "id": 284,
+    "image": "card_284.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "كيوي",
+    "hint1": "كي + ولدان",
+    "hint2": "«كي» + «وي»."
+  },
+  {
+    "id": 285,
+    "image": "card_285.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "مسعود",
+    "hint1": "مس + عود",
+    "hint2": "«مس» + آلة العود."
+  },
+  {
+    "id": 286,
+    "image": "card_286.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "خلود",
+    "hint1": "ود + زيت",
+    "hint2": "«ود» + «خل» (تخيّل الزجاجة خلّاً)."
+  },
+  {
+    "id": 287,
+    "image": "card_287.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "يونان",
+    "hint1": "نان + يد تشير",
+    "hint2": "«نان» + «يو» (أنت)."
+  },
+  {
+    "id": 288,
+    "image": "card_288.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "لقلق",
+    "hint1": "ل + امرأة قلقة",
+    "hint2": "حرف اللام ثم «قلق»."
+  },
+  {
+    "id": 289,
+    "image": "card_289.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "عنكبوت",
+    "hint1": "عنك + حذاء طويل",
+    "hint2": "«عنك» + «بوت»."
+  },
+  {
+    "id": 290,
+    "image": "card_290.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "تاجر",
+    "hint1": "تا + شخص يجرّ صندوقاً",
+    "hint2": "«تا» + «جر»."
+  },
+  {
+    "id": 291,
+    "image": "card_291.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "بغداد",
+    "hint1": "بغ + أب يعانق طفله",
+    "hint2": "«بغ» + «داد» (أب)."
+  },
+  {
+    "id": 292,
+    "image": "card_292.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "السودان",
+    "hint1": "الس + أذن",
+    "hint2": "«الس» + «ودان» (آذان)."
+  },
+  {
+    "id": 293,
+    "image": "card_293.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "كبسة",
+    "hint1": "ة + يد تضغط زرّاً",
+    "hint2": "حرف التاء المربوطة ثم «كبس»."
+  },
+  {
+    "id": 294,
+    "image": "card_294.png",
+    "question": "خمن الاسم من الإيموجي",
+    "answer": "نسر",
+    "hint1": "ن + وجه بسحّاب على الفم",
+    "hint2": "حرف النون ثم «سر»."
+  }
+]

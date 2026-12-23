@@ -1,0 +1,18 @@
+{
+  "name": "rebus",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "puzzles": "node scripts/build-puzzles.mjs",
+    "predev": "node scripts/build-puzzles.mjs",
+    "prebuild": "node scripts/build-puzzles.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "node scripts/build-puzzles.mjs && node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}

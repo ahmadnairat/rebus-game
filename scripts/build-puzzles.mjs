@@ -5,7 +5,9 @@ import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const workbookPath = join(root, "rebus_cards.xlsx");
+const cardsDir = join(root, "public", "cards");
 const outputPath = join(root, "public", "puzzles.json");
+const cardFile = /^card_\d+\.png$/;
 
 const HEADER_FIELDS = {
   "Image Path": "image",
@@ -49,10 +51,11 @@ rows.slice(1).forEach((row, index) => {
   }
   if (!record.image && !record.question && !record.answer) return;
 
-  const number = Number((record.image.match(/(\d+)/) || [])[1]);
+  const imageName = record.image.replace(/^.*[\\/]/, "");
+  const number = Number((imageName.match(/(\d+)/) || [])[1]);
   const puzzle = {
     id: Number.isInteger(number) && number > 0 ? number : index + 1,
-    image: record.image,
+    image: `cards/${imageName}`,
     question: record.question,
     answer: record.answer,
     hint1: record.hint1,
@@ -63,8 +66,8 @@ rows.slice(1).forEach((row, index) => {
   if (blanks.length) {
     throw new Error(`Row ${index + 2} is missing ${blanks.join(", ")}`);
   }
-  if (!existsSync(join(root, puzzle.image))) {
-    throw new Error(`Row ${index + 2} points at a missing image: ${puzzle.image}`);
+  if (!cardFile.test(imageName) || !existsSync(join(cardsDir, imageName))) {
+    throw new Error(`Row ${index + 2} points at a missing image: ${record.image}`);
   }
   puzzles.push(puzzle);
 });

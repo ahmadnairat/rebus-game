@@ -53,7 +53,7 @@ The game is saved as you go, including a game you have not finished. Reload the 
 
 ## Add more puzzles
 
-1. Drop the new image in this folder, next to `rebus_cards.xlsx`. Name it to match the Image Path cell, for example `card_137.png`.
+1. Drop the new image in `public/cards`. Name it to match the Image Path cell, for example `card_137.png`.
 2. Add a row to `rebus_cards.xlsx` with these columns:
 
    - **Image Path** — the file name, such as `card_137.png`

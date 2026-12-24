@@ -30,9 +30,9 @@ for (const puzzle of puzzles) {
   expect(!ids.has(puzzle.id), `duplicate id ${puzzle.id}`);
   images.add(puzzle.image);
   ids.add(puzzle.id);
-  const file = join(root, puzzle.image);
+  const file = join(root, "public", puzzle.image);
   expect(existsSync(file), `missing image file ${puzzle.image}`);
-  expect(puzzle.image === `card_${String(puzzle.id).padStart(2, "0")}.png`, `id/image mismatch for ${puzzle.image}`);
+  expect(puzzle.image === `cards/card_${String(puzzle.id).padStart(2, "0")}.png`, `id/image mismatch for ${puzzle.image}`);
   for (const key of ["question", "answer", "hint1", "hint2"]) {
     expect(typeof puzzle[key] === "string" && puzzle[key].trim(), `${puzzle.image} missing ${key}`);
   }
@@ -77,11 +77,11 @@ for (const [guess, answer, expected] of cases) {
 }
 
 const phrases = buildRound(puzzles, { category: "Phrases", size: "10", shuffle: false });
-expect(phrases.length === 10 && phrases[0].image === "card_01.png", "ordered phrase round");
+expect(phrases.length === 10 && phrases[0].image === "cards/card_01.png", "ordered phrase round");
 const foods = buildRound(puzzles, { category: "Food", size: "20", shuffle: false });
 expect(foods.length === 9, "food round is capped at the category size");
 const all = buildRound(puzzles, { category: "all", size: "all", shuffle: false });
-expect(all.length === 136 && all[0].image === "card_01.png" && all.at(-1).image === "card_136.png", "full ordered round");
+expect(all.length === 136 && all[0].image === "cards/card_01.png" && all.at(-1).image === "cards/card_136.png", "full ordered round");
 
 let seed = 1;
 const random = () => {
